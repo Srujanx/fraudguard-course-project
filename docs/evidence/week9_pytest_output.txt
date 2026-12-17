@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- python
+cachedir: .pytest_cache
+rootdir: /workspace/fraudguard-course-project
+plugins: locust-2.48.0, Faker-40.69.0, anyio-4.16.0, platformdirs-4.15.1
+collecting ... collected 4 items
+
+tests/test_pipeline.py::test_generate_transactions_returns_expected_columns PASSED [ 25%]
+tests/test_pipeline.py::test_generate_transactions_is_reproducible PASSED [ 50%]
+tests/test_pipeline.py::test_fraud_rate_ballpark PASSED                  [ 75%]
+tests/test_pipeline.py::test_model_features_match_deployment_config PASSED [100%]
+
+============================== 4 passed in 0.35s ===============================
