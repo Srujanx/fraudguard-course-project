@@ -1,0 +1,16 @@
+(deleting the ECS service)
+service: INACTIVE, load balancers: 0
+fraudguard-api
+deleted logs
+deleted role fraudguardTaskExecutionRole
+deleted role fraudguardInfraRole
+--- What is left ---
+services:       0
+running tasks:  0
+load balancers: 0
+target groups:  0
+images (ECR):   0
+log groups:     0
+sec. groups:    default
+public IPs/NICs: 0
+TEARDOWN-DONE
