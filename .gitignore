@@ -1,12 +1,16 @@
-cat > .gitignore << 'EOF'
 .venv/
+.srujan/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-data/
+.pytest_cache/
+# data/ stays out of git, except the small config contract the CI tests check
+data/*
+!data/deployment_config.json
 models/
+mlruns/
 api/
 loadtest/
 .env
 .DS_Store
-EOF
+.claude/

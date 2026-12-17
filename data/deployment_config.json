@@ -1,0 +1,15 @@
+{
+  "app_path": "/Users/srujanappu/Desktop/INF_41000_Project/api/app.py",
+  "dockerfile_path": "/Users/srujanappu/Desktop/INF_41000_Project/api/Dockerfile",
+  "model_features": [
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest"
+  ],
+  "deployment_target": "AWS App Runner",
+  "compose_file": "/Users/srujanappu/Desktop/INF_41000_Project/api/docker-compose.yml",
+  "k8s_manifest_file": "/Users/srujanappu/Desktop/INF_41000_Project/api/k8s-deployment.yaml",
+  "teardown_confirmed": false
+}
